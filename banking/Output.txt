@@ -1,0 +1,243 @@
+PS C:\Users\Admin\Desktop\New folder (3)\src> javac banking/*.java
+PS C:\Users\Admin\Desktop\New folder (3)\src> java banking/MainApp
+========================================
+  Welcome to Sunrise Engineering Bank
+  Micro-Project by Irfan & Srihari
+========================================
+
+Staff Username (admin): admin
+Staff Password (1234) : 1234
+Login successful! Welcome, admin.
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 1
+Enter Account Holder Name: Srihari
+Enter Account Type (SAVINGS / CURRENT): SAVINGS
+Enter Initial Deposit (Rs.): 500
+[Audit Thread] Logged -> CREATE | Acc#1001 | SAVINGS | Opening: Rs. 500.00
+[JDBC Notice] MySQL/JDBC driver not connected (ClassNotFoundException). Continuing in in-memory mode.
+Account Created Successfully!
+Acc#1001 | Srihari         | SAVINGS | Balance: Rs. 500.00 | Min Bal: Rs. 500.0
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 1
+Enter Account Holder Name: Irfan
+Enter Account Type (SAVINGS / CURRENT): SAVINGS
+Enter Initial Deposit (Rs.): 1000
+[Audit Thread] Logged -> CREATE | Acc#1002 | SAVINGS | Opening: Rs. 1000.00
+Account Created Successfully!
+Acc#1002 | Irfan           | SAVINGS | Balance: Rs. 1000.00 | Min Bal: Rs. 500.0
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 6
+
+--- All Registered Accounts (2) ---
+Acc#1001 | Srihari         | SAVINGS | Balance: Rs. 500.00 | Min Bal: Rs. 500.0
+Acc#1002 | Irfan           | SAVINGS | Balance: Rs. 1000.00 | Min Bal: Rs. 500.0
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 5
+
+--- Transaction History (2) ---
+ * CREATE | Acc#1001 | SAVINGS | Opening: Rs. 500.00
+ * CREATE | Acc#1002 | SAVINGS | Opening: Rs. 1000.00
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 2
+Enter Account Number: Acc#1002
+Input Error: Please enter valid numbers and SAVINGS or CURRENT for account type.
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 2
+Enter Account Number: 2
+Enter Deposit Amount (Rs.): 100
+Enter Remark (press Enter for default): 
+Banking Error: Account #2 not found.
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 6
+
+--- All Registered Accounts (2) ---
+Acc#1001 | Srihari         | SAVINGS | Balance: Rs. 500.00 | Min Bal: Rs. 500.0
+Acc#1002 | Irfan           | SAVINGS | Balance: Rs. 1000.00 | Min Bal: Rs. 500.0
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 2
+Enter Account Number: Irfan
+Input Error: Please enter valid numbers and SAVINGS or CURRENT for account type.
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 2
+Enter Account Number: 1001
+Enter Deposit Amount (Rs.): 1000
+Enter Remark (press Enter for default): 
+----------------------------------------
+           TRANSACTION RECEIPT
+Action  : DEPOSIT (Cash Deposit)
+Amount  : Rs. 1000.00
+Balance : Rs. 1500.00
+----------------------------------------
+[Audit Thread] Logged -> DEPOSIT | Acc#1001 | Rs. 1000.00 | Note: Cash Deposit
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 6
+
+--- All Registered Accounts (2) ---
+Acc#1001 | Srihari         | SAVINGS | Balance: Rs. 1500.00 | Min Bal: Rs. 500.0
+Acc#1002 | Irfan           | SAVINGS | Balance: Rs. 1000.00 | Min Bal: Rs. 500.0
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 3
+Enter Account Number: 1002
+Enter Withdrawal Amount (Rs.): 100
+----------------------------------------
+           TRANSACTION RECEIPT
+Action  : WITHDRAWAL
+Amount  : Rs. 100.00
+Balance : Rs. 900.00
+----------------------------------------
+[Audit Thread] Logged -> WITHDRAW | Acc#1002 | Rs. 100.00 | New Bal: Rs. 900.00
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 6
+
+--- All Registered Accounts (2) ---
+Acc#1001 | Srihari         | SAVINGS | Balance: Rs. 1500.00 | Min Bal: Rs. 500.0
+Acc#1002 | Irfan           | SAVINGS | Balance: Rs. 900.00 | Min Bal: Rs. 500.0
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 4
+Enter Account Number: 1001
+Current Balance for Acc#1001: Rs. 1500.00
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 5
+
+--- Transaction History (4) ---
+ * CREATE | Acc#1001 | SAVINGS | Opening: Rs. 500.00
+ * CREATE | Acc#1002 | SAVINGS | Opening: Rs. 1000.00
+ * DEPOSIT | Acc#1001 | Rs. 1000.00 | Note: Cash Deposit
+ * WITHDRAW | Acc#1002 | Rs. 100.00 | New Bal: Rs. 900.00
+[Ready for next operation]
+
+-------------- MAIN MENU --------------
+1. Create New Account (Savings / Current)
+2. Deposit Money
+3. Withdraw Money
+4. Balance Enquiry
+5. View Transaction History
+6. View All Accounts
+7. Exit
+Enter your choice (1-7): 7
+Thank you for banking with Sunrise Engineering Bank!
